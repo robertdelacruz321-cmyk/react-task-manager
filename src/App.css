@@ -1,0 +1,90 @@
+/* Center and size the form */
+.app-wrapper{
+  text-align: center;
+}
+.task-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px; /* Space between the two inputs */
+  max-width: 450px;
+  margin: 0 auto; 
+  padding: 20px;
+}
+
+/* Ensure label and input are stacked and aligned */
+.input-group {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+}
+
+.input-group label {
+  font-weight: 700;
+  color: #2d3436;
+  margin-bottom: 8px;
+  font-size: 0.95rem;
+  text-transform: uppercase; /* Makes labels more visible */
+  letter-spacing: 1px;
+}
+
+/* HIGH VISIBILITY INPUTS */
+.input-group input {
+  width: 100%;
+  padding: 14px;
+  font-size: 1rem;
+  border: 2px solid #2d3436; /* Dark, visible border */
+  border-radius: 8px;
+  background-color: #1a1515;
+  box-sizing: border-box; /* Keeps them exactly the same width */
+  transition: all 0.3s ease;
+}
+
+/* Focus state makes it pop when clicked */
+.input-group input:focus {
+  border-color: #0984e3;
+  box-shadow: 0 0 8px rgba(9, 132, 227, 0.2);
+  outline: none;
+}
+
+.add-btn {
+  width: 100%;
+  padding: 15px;
+  background-color: #2d3436; /* Dark professional button */
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 800;
+  font-size: 1rem;
+  cursor: pointer;  
+  margin-top: 10px;
+}
+
+.add-btn:hover {
+  background-color: #300f0f;
+}
+
+.input-group input[type="datetime-local"],
+.input-group input[type="date"],
+.input-group input[type="time"] {
+  color: #ffffff !important; /* Force text to white */
+}
+
+::-webkit-calendar-picker-indicator {
+  filter: invert(1); 
+  cursor: pointer;
+}
+
+/* 3. Ensure the text inside the input wrapper is also white (for Chrome/Edge) */
+::-webkit-datetime-edit-fields-wrapper {
+  color: #ffffff;
+}
+
+
+.input-group input::placeholder {
+  color: #888888;
+  opacity: 1;
+}
+.input-group input[type="text"]{
+  color: white;
+}
